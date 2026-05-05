@@ -1,0 +1,18 @@
+data:
+  dataset_name: CIFAR10
+  data_dir: ./data
+  batch_size: 64
+  num_workers: 2
+
+model:
+  model_name: CNN
+  input_channels: 3
+  num_classes: 10
+
+train:
+  epochs: 10
+  learning_rate: 0.001
+  weight_decay: 0.0
+  device: auto
+  save_dir: ./checkpoints
+  log_interval: 100

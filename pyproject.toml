@@ -1,0 +1,7 @@
+[project]
+name = "cnn-project"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = ["torch>=2.0.0,<2.6", "torchvision>=0.15.0,<0.21", "pydantic", "pyyaml"]
+
+# GPU安装: uv pip install torch torchvision --index-url https://download.pytorch.org/whl/cu121
